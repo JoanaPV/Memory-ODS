@@ -1,0 +1,32 @@
+#body{
+    background-size: contain;
+}
+#contenidor {
+    display: flex;
+    flex-wrap: wrap;
+    width: 60vw;
+    border-radius: 30px;
+}
+
+.items {
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    margin: 4px;
+    object-fit: fill;
+    background-image: url("imatges/ODS.png");
+    background-size: cover;
+    background-position: center;
+    transition: transform 1s;
+}
+.items img{
+    display: none;
+}
+.mostrar img{
+    display: block;
+    background-image: none;
+}
+
+.items:hover {
+    transform: scale(1.1);
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MEMORY: Els ODS</title>
+    <link rel="icon" href="imatges/ODS.png" type="image/x-icon">
+    <script src="main.js" defer></script>
+   <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body id="body" class="container-fluid align-content-center text-primary">
+    <h1 class="text-center">MEMORY</h1>
+    <p id="missatge" class="text-center fw-bold h2 text-white text-bg-primary"></p>
+    <button onclick="inicia()" id="comenza" class="btn text-primary border-black">Iniciar Memory</button>
+    <select class="text-primary" name="nivells" id="nvl">
+        <option value="Facil">Nivell Facil (5 parelles)</option>
+        <option value="Mig">Nivell Mig (10 parelles)</option>
+        <option value="Dificil">Nivell Difícil (15 parelles)</option>
+    </select>
+    <br>
+    <div id="contenidor" class="w-100 h-100 justify-content-center">
+    </div>
+    <div id="records" class="text-center align-content-end">
+        <h2>Records:</h2>
+        <ul id="llista"></ul>
+    </div>
+</body>
+</html>
